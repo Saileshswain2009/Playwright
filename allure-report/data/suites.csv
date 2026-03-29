@@ -1,0 +1,6 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","26297","@Web Calendar validations","chromium","2026-02-23","passed","2026-02-23","","Calender.spec.js","",""
+"","12727","@Web Google page title","chromium","2026-02-23","passed","2026-02-23","","Basic.spec.js","",""
+"","32464","@Web Client App login","chromium","2026-02-23","passed","2026-02-23","","ClientAppOtherWay.spec.js","",""
+"","23430","@Web Login Playwright test","chromium","2026-02-23","passed","2026-02-23","","ClientApp.spec.js","",""
+"","26588","@Webst Client App login","chromium","2026-02-21","passed","2026-02-21","","ClientAppOtherWay.spec.js","",""
